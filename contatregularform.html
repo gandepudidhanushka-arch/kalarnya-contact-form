@@ -1,0 +1,131 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:#0f0f0f;
+      font-family:'Poppins',sans-serif;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .contact-box{
+      width:100%;
+      max-width:600px;
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(212,175,109,0.3);
+      border-radius:24px;
+      padding:45px 35px;
+      backdrop-filter:blur(10px);
+    }
+
+    h1{
+      text-align:center;
+      color:#d4af6d;
+      font-family:'Cinzel',serif;
+      margin-bottom:10px;
+      font-size:38px;
+    }
+
+    p{
+      text-align:center;
+      color:#d8c4a0;
+      margin-bottom:35px;
+    }
+
+    form{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+
+    input,
+    textarea{
+      width:100%;
+      padding:16px;
+      border:none;
+      outline:none;
+      border-radius:14px;
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(212,175,109,0.25);
+      color:white;
+      font-size:15px;
+    }
+
+    input::placeholder,
+    textarea::placeholder{
+      color:#bfa77d;
+    }
+
+    textarea{
+      min-height:140px;
+      resize:none;
+    }
+
+    button{
+      background:#d4af6d;
+      color:black;
+      border:none;
+      padding:16px;
+      border-radius:14px;
+      font-size:16px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s ease;
+    }
+
+    button:hover{
+      transform:translateY(-2px);
+      opacity:0.9;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="contact-box">
+
+    <h1>Contact Us</h1>
+
+    <p>
+      We'd love to hear from you.
+    </p>
+
+    <form action="https://formsubmit.co/gandepudidhanushka@gmail.com" method="POST">
+
+      <input type="text" name="Name" placeholder="Your Name" required>
+
+      <input type="email" name="Email" placeholder="Your Email" required>
+
+      <input type="tel" name="Contact" placeholder="Your Contact Number" required>
+
+      <textarea name="Message" placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
+```
